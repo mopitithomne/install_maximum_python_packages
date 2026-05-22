@@ -133,7 +133,7 @@ dependencies = [
     "pyopengl>=3.1.10",
     "pypdf2>=3.0.1",
     "pyproj>=3.7.2",
-    "pyqt6>=6.11.0",
+    "pyqt6>=6.7.0,<6.10.0",
     "pytest>=9.0.3",
     "python-docx>=1.2.0",
     "pytorch-lightning>=2.6.4",
@@ -189,3 +189,6 @@ dependencies = [
     "xlsxwriter>=3.2.9",
     "xlwt>=1.3.0",
 ]
+
+[tool.uv.extra-build-dependencies]
+nuitka = ["setuptools"]
